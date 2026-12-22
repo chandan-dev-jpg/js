@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body style="background-color: grey">
+    <div>
+      <h1>Images</h1>
+      <ul id="images">
+        <li>
+          <img
+            src="https://images.unsplash.com/photo-1797474211124-3ca51c469d1a?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+            alt=""
+            style="width: 200px; height: 200px"
+            id="image1"
+          />
+        </li>
+        <li>
+          <img
+            src="https://images.unsplash.com/photo-1797474211124-3ca51c469d1a?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+            alt=""
+            style="width: 200px; height: 200px"
+            id="image2"
+          />
+        </li>
+        <li>
+          <img
+            src="https://images.unsplash.com/photo-1797474211124-3ca51c469d1a?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+            alt=""
+            style="width: 200px; height: 200px"
+            id="image3"
+          />
+        </li>
+        <li>
+          <img
+            src="https://images.unsplash.com/photo-1797474211124-3ca51c469d1a?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+            alt=""
+            style="width: 200px; height: 200px"
+            id="image4"
+          />
+        </li>
+      </ul>
+    </div>
+  </body>
+  <script>
+    // document.getElementById('image1').onclick=function()
+    // {
+    //     alert('not aollow')
+    // }
+
+    //  document.getElementById('image1').addEventListener('click',function()
+    // {
+    //     alert('not allowed')
+    // })
+
+    // attachEvent()
+    //jQuery - On
+
+    //type, timestamp, defaultPrevented
+    //target, toElement, srcElement, currentTarget
+    //clientX, clientY, screenX, screenY
+    //altkey, ctlKey, shifKey, keyCode
+
+    //  document.getElementById('image1').addEventListener('click',function(e)
+    // {
+    // console.log(" cliked Image1")
+
+    // },true)
+    // document.getElementById('images').addEventListener('click',function(e)
+    // {
+    //     console.log(" cliked Images")
+    //     e.stopPropagation();
+    // },tru e)
+
+    //Event Propagation
+    // -- meaning how an event travels through HTML elements when an event occurs.
+    // 3 phases
+    // 1. Capturing Phase => top -> bottom
+    // parent -> child
+    // 2.Target Phase
+    // Event reaches clicked element
+    // 3.Bobbling => Bottom -> top
+    // child -> parent
+
+    //stopPropagation() -->it is used to stop an event from propagating (moving) to parent element.
+    //preventedDefault()
+
+    // document.getElementById('images').addEventListener('click',function(e)
+    // {
+    // // console.log(e.target.parentNode);
+    // if(e.target.tagName=='IMG')
+    // {
+    // console.log(e.target.id)
+    //     let removeIt=e.target.parentNode;
+    //     removeIt.remove()
+    //     // removeIt.parentNode.removeChild(removeIt)
+    // }
+    // }
+
+    // )
+    document.getElementById("images").addEventListener("click", function (e) {
+      console.log(e.ctrlKey);
+    });
+    //type -> 	Which event occurred (click, keydown, etc.)
+    // timestamp -> 	Returns event creation time
+    // defaultPrevented  -> Checks whether the default action was prevented.[true/false]
+    //target   -> Original element that triggered event
+    //toElement  -> used to identify the element the mouse pointer moved to.
+    //srcElement -> legacy (old) event property that identifies the element where the event originally occurred.
+    // currentTarget -> tells us which HTML element has the event listener attached to it.
+    //clientX -> Mouse position on the X-axis (horizontal).
+    //clientY  -> Mouse position on the Y-axis (vertical).
+    //screenX  -> Horizontal position from the left side of the screen.
+    //screenY  -> Horizontal position from the left side of the screen.
+
+    // These properties are used to detect whether a keyboard key is pressed during a keyboard event.
+    //altkey -> Checks whether the Alt key is pressed or not.
+    // ctlKey  -> Checks whether the Ctrl key is pressed or not.
+    //shifKey -> Checks whether the Shift key is pressed or not.
+    //  keyCode -> Returns the numeric code of the pressed key.
+  </script>
+</html>
